@@ -71,7 +71,7 @@ function createTimer(totalSeconds) {
       // Update styling to match the expired state
       card.classList.add('expired');
       labelSpan.innerText = '';
-      displaySpan.innerText = 'Hey, I love you -----This Barbie is my Doll';
+      displaySpan.innerText = 'Timer Is Up !';
       actionBtn.className = 'stop-btn';
       actionBtn.innerText = 'Stop';
     }
